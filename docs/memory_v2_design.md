@@ -1,6 +1,6 @@
 # 端侧 Agent 记忆系统 v2 — 设计方案
 
-- **状态**：待开工（P0–P5 已完成并合并进 main，见 [`orin_edge_plan.md`](orin_edge_plan.md)）
+- **状态**：Q1–Q7 闸门全部通过（Orin 实跑，见 §14）；Q9 机制已实现并实测、收尾项见 [Q9 方案 §8](q9_multimodal_plan.md)；Q8 方案待拍板（见 [e2e_qa_plan.md](e2e_qa_plan.md)）。P0–P5 已完成并合并进 main，见 [`orin_edge_plan.md`](orin_edge_plan.md)
 - **定案**：2026-10-21
 - **引用策略**：核心机制**锚定已落地系统**（以 GitHub star 与持续提交为证）；2026 预印本**仅作旁证**，逐条标注「预印本 / 有无代码」
 
